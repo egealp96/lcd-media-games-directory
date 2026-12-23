@@ -1,0 +1,112 @@
+{
+  "publisher": "LCD Media & Games",
+  "hub": "https://lcdmediagames.com/apps/",
+  "apps": [
+    {
+      "name": "Clearify: AI Photo Restorer",
+      "url": "https://lcdmediagames.com/clearify-ai-photo-enhancer/",
+      "ios": "https://apps.apple.com/app/id6738431506"
+    },
+    {
+      "name": "Calories AI: Calorie Counter",
+      "url": "https://lcdmediagames.com/calories-ai-calorie-scanner/",
+      "ios": "https://apps.apple.com/app/id6752133683"
+    },
+    {
+      "name": "ActLike: AI Face Swap Video",
+      "url": "https://lcdmediagames.com/actlike/",
+      "web": "https://actlikeai.video",
+      "ios": "https://apps.apple.com/app/id6761327996"
+    },
+    {
+      "name": "TalkPix: AI Talking Photo",
+      "url": "https://lcdmediagames.com/talkpix-ai-talking-photo-app/",
+      "web": "https://www.talkpix.ai",
+      "ios": "https://apps.apple.com/app/id6780175690"
+    },
+    {
+      "name": "Songella: AI Custom Song Maker",
+      "url": "https://lcdmediagames.com/songella-ai-custom-song-maker-app/",
+      "web": "https://songella.com",
+      "ios": "https://apps.apple.com/app/id6801826838"
+    },
+    {
+      "name": "FanCam AI: Fan Cam Video Maker",
+      "url": "https://lcdmediagames.com/fancam-ai-fan-cam-video-maker-app/",
+      "web": "https://fancamai.app",
+      "ios": "https://apps.apple.com/app/id6778370671"
+    },
+    {
+      "name": "Stlify AI: Photo to 3D Model",
+      "url": "https://lcdmediagames.com/stlify-ai-photo-to-3d-model/",
+      "web": "https://stlify.ai"
+    },
+    {
+      "name": "STL Viewer: 3D Print Tools",
+      "url": "https://lcdmediagames.com/stl-viewer/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.stlviewer"
+    },
+    {
+      "name": "SnapSpace: Photo Cleaner",
+      "url": "https://lcdmediagames.com/snapspace-photo-cleaner-app/",
+      "ios": "https://apps.apple.com/app/id6757266657"
+    },
+    {
+      "name": "SuppScan: Supplement Scanner",
+      "url": "https://lcdmediagames.com/suppscan-supplement-scanner-app-for-iphone/",
+      "ios": "https://apps.apple.com/app/id6746134529"
+    },
+    {
+      "name": "Erase Background - Remove BG",
+      "url": "https://lcdmediagames.com/erase-background-remove-bg-app/",
+      "ios": "https://apps.apple.com/app/id6756786086",
+      "android": "https://play.google.com/store/apps/details?id=com.lcdmediagames.erasebg"
+    },
+    {
+      "name": "Halfway: Live Voice Translator",
+      "url": "https://lcdmediagames.com/halfway/",
+      "ios": "https://apps.apple.com/app/id6838299651",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.canliceviri"
+    },
+    {
+      "name": "Darts Scorer: Dart Counter",
+      "url": "https://lcdmediagames.com/darts-scorer/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.dartsscorer"
+    },
+    {
+      "name": "Rowly: Knit & Crochet Counter",
+      "url": "https://lcdmediagames.com/row-counter/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.rowcounter"
+    },
+    {
+      "name": "Rookclock: Chess Clock Timer",
+      "url": "https://lcdmediagames.com/chess-clock/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.chessclock"
+    },
+    {
+      "name": "Itemry: Home Inventory Tracker",
+      "url": "https://lcdmediagames.com/home-inventory-app/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.itemry"
+    },
+    {
+      "name": "FitDays: Home Workout Plan",
+      "url": "https://lcdmediagames.com/fitdays/",
+      "android": "https://play.google.com/store/apps/details?id=com.lcdmediagames.fitdays"
+    },
+    {
+      "name": "PulseTimer: HIIT & Tabata",
+      "url": "https://lcdmediagames.com/pulse-timer/",
+      "android": "https://play.google.com/store/apps/details?id=com.lcdmediagames.pulsetimer"
+    },
+    {
+      "name": "Carvly: Car Maintenance Log",
+      "url": "https://lcdmediagames.com/car-maintenance-app/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.carvly"
+    },
+    {
+      "name": "Pawvy: Pet Health Tracker",
+      "url": "https://lcdmediagames.com/pet-health-app/",
+      "android": "https://play.google.com/store/apps/details?id=com.egealp.pawvy"
+    }
+  ]
+}

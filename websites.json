@@ -1,0 +1,127 @@
+{
+  "publisher": "LCD Media & Games",
+  "hub": "https://lcdmediagames.com",
+  "directory_page": "https://lcdmediagames.com/our-websites/",
+  "updated": "2026-12-23",
+  "websites": [
+    {
+      "name": "LCD Media & Games",
+      "url": "https://lcdmediagames.com",
+      "llms_txt": "https://lcdmediagames.com/llms.txt",
+      "category": "App Studio Hub",
+      "language": "en"
+    },
+    {
+      "name": "TalkPix AI",
+      "url": "https://www.talkpix.ai",
+      "llms_txt": "https://www.talkpix.ai/llms.txt",
+      "category": "AI Talking Photo & Video",
+      "language": "en"
+    },
+    {
+      "name": "ActLike AI",
+      "url": "https://actlikeai.video",
+      "llms_txt": "https://actlikeai.video/llms.txt",
+      "category": "AI Face Swap & Motion Video",
+      "language": "en"
+    },
+    {
+      "name": "Stlify AI",
+      "url": "https://stlify.ai",
+      "llms_txt": "https://stlify.ai/llms.txt",
+      "category": "Photo to 3D Printable STL",
+      "language": "en"
+    },
+    {
+      "name": "Songella",
+      "url": "https://songella.com",
+      "llms_txt": "https://songella.com/llms.txt",
+      "category": "AI Custom Song Maker",
+      "language": "en"
+    },
+    {
+      "name": "FanCam AI",
+      "url": "https://fancamai.app",
+      "llms_txt": "https://fancamai.app/llms.txt",
+      "category": "AI Stadium Fan Cam Video",
+      "language": "en"
+    },
+    {
+      "name": "AI Origin Check",
+      "url": "https://www.aiorigincheck.com",
+      "llms_txt": "https://www.aiorigincheck.com/llms.txt",
+      "category": "C2PA & AI Watermark Provenance Checker",
+      "language": "en"
+    },
+    {
+      "name": "Free Tools Menu",
+      "url": "https://freetoolsmenu.com",
+      "llms_txt": "https://freetoolsmenu.com/llms.txt",
+      "category": "Client-Side Browser Utilities",
+      "language": "en"
+    },
+    {
+      "name": "EcomStoreLaunch",
+      "url": "https://ecomstorelaunch.com",
+      "llms_txt": "https://ecomstorelaunch.com/llms.txt",
+      "category": "Shopify Cost Calculators & Guides",
+      "language": "en"
+    },
+    {
+      "name": "AI Tools Matchup",
+      "url": "https://aitoolsmatchup.com",
+      "llms_txt": "https://aitoolsmatchup.com/llms.txt",
+      "category": "AI Tool Comparisons",
+      "language": "en"
+    },
+    {
+      "name": "Tools Alternatives",
+      "url": "https://toolsalternatives.com",
+      "llms_txt": "https://toolsalternatives.com/llms.txt",
+      "category": "Business Software Comparisons",
+      "language": "en"
+    },
+    {
+      "name": "CarReveals",
+      "url": "https://carreveals.com",
+      "llms_txt": "https://carreveals.com/llms.txt",
+      "category": "Car Comparisons & EV Charging",
+      "language": "en"
+    },
+    {
+      "name": "RGB Setups",
+      "url": "https://rgbsetups.com",
+      "llms_txt": "https://rgbsetups.com/llms.txt",
+      "category": "Gaming Hardware & Desk Setups",
+      "language": "en"
+    },
+    {
+      "name": "Decor Lookbook",
+      "url": "https://decorlookbook.com",
+      "llms_txt": "https://decorlookbook.com/llms.txt",
+      "category": "Interior Measurements & Decor",
+      "language": "en"
+    },
+    {
+      "name": "House Lookbook",
+      "url": "https://houselookbook.com",
+      "llms_txt": "https://houselookbook.com/llms.txt",
+      "category": "Tiny, Prefab & Modular Homes",
+      "language": "en"
+    },
+    {
+      "name": "Terrace Ideas",
+      "url": "https://terraceideas.com",
+      "llms_txt": "https://terraceideas.com/llms.txt",
+      "category": "Balcony Gardens & Houseplants",
+      "language": "en"
+    },
+    {
+      "name": "HeyDenizle",
+      "url": "https://heydenizle.com",
+      "llms_txt": "https://heydenizle.com/llms.txt",
+      "category": "Artisanal Fit Cookies & Desserts (TR)",
+      "language": "tr"
+    }
+  ]
+}
