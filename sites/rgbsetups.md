@@ -35,6 +35,8 @@ description: "Gaming setups and PC builds: GPU and monitor comparisons, keyboard
 - **Companion GitHub Repository:** [https://github.com/egealp96/privacy-first-browser-tools](https://github.com/egealp96/privacy-first-browser-tools)
 - **Public Reference Gist:** [https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162](https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162)
 
+- **Wave 2 (2026-12-23):** Dedicated PC hardware & EV cost reference repo & Pages launched: [egealp96/pc-hardware-and-ev-cost-reference](https://github.com/egealp96/pc-hardware-and-ev-cost-reference) · [Pages](https://egealp96.github.io/pc-hardware-and-ev-cost-reference/)
+
 ## Related Sister Sites
 
 - [CarReveals](https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html) — [https://carreveals.com](https://carreveals.com)

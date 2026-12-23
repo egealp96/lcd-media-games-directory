@@ -35,6 +35,8 @@ description: "Garden, balcony and terrace ideas: houseplants and plant care, lan
 - **Companion GitHub Repository:** [https://github.com/egealp96/privacy-first-browser-tools](https://github.com/egealp96/privacy-first-browser-tools)
 - **Public Reference Gist:** [https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162](https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162)
 
+- **Wave 2 (2026-12-23):** Dedicated measurement & building-code companion repo & Pages launched: [egealp96/home-interior-and-balcony-specs](https://github.com/egealp96/home-interior-and-balcony-specs) · [Pages](https://egealp96.github.io/home-interior-and-balcony-specs/)
+
 ## Related Sister Sites
 
 - [Decor Lookbook](https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html) — [https://decorlookbook.com](https://decorlookbook.com)

@@ -34,6 +34,8 @@ description: "FanCam AI ('FanCam AI: Fan Cam Video Maker') is an app for iPhone,
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/fancam.html](https://egealp96.github.io/lcd-media-games-directory/sites/fancam.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
 - **Public Reference Gist:** [https://gist.github.com/egealp96/679e9b13850e5357455753356c3565e5](https://gist.github.com/egealp96/679e9b13850e5357455753356c3565e5)
 
+- **Wave 2 (2026-12-23):** Submitted to [YSGStudyHards/Awesome-Tools#515](https://github.com/YSGStudyHards/Awesome-Tools/pull/515).
+
 ## Related Sister Sites
 
 - [ActLike AI](https://egealp96.github.io/lcd-media-games-directory/sites/actlike.html) — [https://actlikeai.video](https://actlikeai.video)

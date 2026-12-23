@@ -35,6 +35,8 @@ description: "New and popular AI tools compared: ChatGPT, Claude and Gemini upda
 - **Companion GitHub Repository:** [https://github.com/egealp96/privacy-first-browser-tools](https://github.com/egealp96/privacy-first-browser-tools)
 - **Public Reference Gist:** [https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162](https://gist.github.com/egealp96/2f45b3424edc0cf543e4880cecffd162)
 
+- **Wave 2 (2026-12-23):** Dedicated companion benchmark repo & GitHub Pages micro-site launched: [egealp96/ai-and-saas-free-tier-benchmarks](https://github.com/egealp96/ai-and-saas-free-tier-benchmarks) · [Pages](https://egealp96.github.io/ai-and-saas-free-tier-benchmarks/)
+
 ## Related Sister Sites
 
 - [Tools Alternatives](https://egealp96.github.io/lcd-media-games-directory/sites/toolsalternatives.html) — [https://toolsalternatives.com](https://toolsalternatives.com)

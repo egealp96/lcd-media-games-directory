@@ -36,6 +36,8 @@ description: "Free browser-based tools: word counter, percentage calculator, pas
 - **Public Reference Gist:** [https://gist.github.com/egealp96/de64cc53f662ea214c446464514fe3a0](https://gist.github.com/egealp96/de64cc53f662ea214c446464514fe3a0)
 - **Curated Directory PR:** https://github.com/aviaryan/awesome-no-login-web-apps/pull/1462
 
+- **Wave 2 (2026-12-23):** Submitted to [iAmCorey/awesome-indie-hacker-tools#463](https://github.com/iAmCorey/awesome-indie-hacker-tools/pull/463).
+
 ## Related Sister Sites
 
 - [AI Origin Check](https://egealp96.github.io/lcd-media-games-directory/sites/aiorigincheck.html) — [https://www.aiorigincheck.com](https://www.aiorigincheck.com)

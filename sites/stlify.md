@@ -38,6 +38,8 @@ description: "Stlify AI (stlify.ai) turns a single photo into a 3D printable mod
 - **Curated Directory PR:** https://github.com/aviaryan/awesome-no-login-web-apps (open)
 - **Curated Directory PR:** https://github.com/ellisonleao/magictools (open)
 
+- **Wave 2 (2026-12-23):** Submitted to [YSGStudyHards/Awesome-Tools#515](https://github.com/YSGStudyHards/Awesome-Tools/pull/515).
+
 ## Related Sister Sites
 
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)

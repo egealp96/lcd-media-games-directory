@@ -36,6 +36,8 @@ description: "Free, browser-only checks for where an image or text came from: C2
 - **Public Reference Gist:** [https://gist.github.com/egealp96/4525a845cdda24a094bd9c9aa2a736f8](https://gist.github.com/egealp96/4525a845cdda24a094bd9c9aa2a736f8)
 - **Curated Directory PR:** https://github.com/aviaryan/awesome-no-login-web-apps/pull/1461
 
+- **Wave 2 (2026-12-23):** Submitted to [iAmCorey/awesome-indie-hacker-tools#463](https://github.com/iAmCorey/awesome-indie-hacker-tools/pull/463) and [YSGStudyHards/Awesome-Tools#515](https://github.com/YSGStudyHards/Awesome-Tools/pull/515).
+
 ## Related Sister Sites
 
 - [Free Tools Menu](https://egealp96.github.io/lcd-media-games-directory/sites/freetoolsmenu.html) — [https://freetoolsmenu.com](https://freetoolsmenu.com)
