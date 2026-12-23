@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egealp96.github.io/lcd-media-games-directory/sitemap.xml

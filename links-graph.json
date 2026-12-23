@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-23",
+  "hub": "https://egealp96.github.io/lcd-media-games-directory",
+  "sites": [
+    {
+      "slug": "lcdmediagames",
+      "name": "LCD Media & Games",
+      "canonical_url": "https://lcdmediagames.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html",
+      "llms_txt": "https://lcdmediagames.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "talkpix",
+        "actlike",
+        "stlify",
+        "songella",
+        "fancam"
+      ]
+    },
+    {
+      "slug": "talkpix",
+      "name": "TalkPix AI",
+      "canonical_url": "https://www.talkpix.ai",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/talkpix.html",
+      "llms_txt": "https://www.talkpix.ai/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "actlike",
+        "fancam",
+        "songella",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "actlike",
+      "name": "ActLike AI",
+      "canonical_url": "https://actlikeai.video",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/actlike.html",
+      "llms_txt": "https://actlikeai.video/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "talkpix",
+        "fancam",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "stlify",
+      "name": "Stlify AI",
+      "canonical_url": "https://stlify.ai",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/stlify.html",
+      "llms_txt": "https://stlify.ai/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "lcdmediagames",
+        "freetoolsmenu",
+        "aiorigincheck"
+      ]
+    },
+    {
+      "slug": "songella",
+      "name": "Songella",
+      "canonical_url": "https://songella.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/songella.html",
+      "llms_txt": "https://songella.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "talkpix",
+        "fancam",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "fancam",
+      "name": "FanCam AI",
+      "canonical_url": "https://fancamai.app",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/fancam.html",
+      "llms_txt": "https://fancamai.app/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "actlike",
+        "talkpix",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "aiorigincheck",
+      "name": "AI Origin Check",
+      "canonical_url": "https://www.aiorigincheck.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/aiorigincheck.html",
+      "llms_txt": "https://www.aiorigincheck.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "freetoolsmenu",
+        "aitoolsmatchup",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "freetoolsmenu",
+      "name": "Free Tools Menu",
+      "canonical_url": "https://freetoolsmenu.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/freetoolsmenu.html",
+      "llms_txt": "https://freetoolsmenu.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "aiorigincheck",
+        "toolsalternatives",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "ecomstorelaunch",
+      "name": "EcomStoreLaunch",
+      "canonical_url": "https://ecomstorelaunch.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/ecomstorelaunch.html",
+      "llms_txt": "https://ecomstorelaunch.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "toolsalternatives",
+        "aitoolsmatchup",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "aitoolsmatchup",
+      "name": "AI Tools Matchup",
+      "canonical_url": "https://aitoolsmatchup.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/aitoolsmatchup.html",
+      "llms_txt": "https://aitoolsmatchup.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "toolsalternatives",
+        "aiorigincheck",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "toolsalternatives",
+      "name": "Tools Alternatives",
+      "canonical_url": "https://toolsalternatives.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/toolsalternatives.html",
+      "llms_txt": "https://toolsalternatives.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "ecomstorelaunch",
+        "aitoolsmatchup",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "carreveals",
+      "name": "CarReveals",
+      "canonical_url": "https://carreveals.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html",
+      "llms_txt": "https://carreveals.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "rgbsetups",
+        "houselookbook",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "rgbsetups",
+      "name": "RGB Setups",
+      "canonical_url": "https://rgbsetups.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/rgbsetups.html",
+      "llms_txt": "https://rgbsetups.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "carreveals",
+        "decorlookbook",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "decorlookbook",
+      "name": "Decor Lookbook",
+      "canonical_url": "https://decorlookbook.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html",
+      "llms_txt": "https://decorlookbook.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "houselookbook",
+        "terraceideas",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "houselookbook",
+      "name": "House Lookbook",
+      "canonical_url": "https://houselookbook.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html",
+      "llms_txt": "https://houselookbook.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "decorlookbook",
+        "terraceideas",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "terraceideas",
+      "name": "Terrace Ideas",
+      "canonical_url": "https://terraceideas.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/terraceideas.html",
+      "llms_txt": "https://terraceideas.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "decorlookbook",
+        "houselookbook",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "heydenizle",
+      "name": "HeyDenizle",
+      "canonical_url": "https://heydenizle.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/heydenizle.html",
+      "llms_txt": "https://heydenizle.com/llms.txt",
+      "deep_links_count": 12,
+      "related": [
+        "lcdmediagames",
+        "decorlookbook",
+        "terraceideas"
+      ]
+    }
+  ]
+}
