@@ -11,6 +11,7 @@ description: "Free browser-based tools: word counter, percentage calculator, pas
 
 - **Official Website:** [https://freetoolsmenu.com](https://freetoolsmenu.com)
 - **AI Crawler Index (`llms.txt`):** [https://freetoolsmenu.com/llms.txt](https://freetoolsmenu.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://freetoolsmenu.com/llms-full.txt](https://freetoolsmenu.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Privacy-First Browser Tools · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Free browser-based tools: word counter, percentage calculator, pas
 - [QR Code Size for Business Cards: Measure, Export and Proof](https://freetoolsmenu.com/generators/qr-code-size-for-business-cards/) — Choose a QR code size for a business card using module count, a four-module quiet zone and a final-size print test. Includes a worked SVG and PNG example.
 - [How to Compress a JPEG Under 200 KB Without Uploading It](https://freetoolsmenu.com/image-tools/compress-jpeg-under-200-kb/) — Resize and compress a JPEG locally in your browser. Check exact bytes, preserve minimum pixel dimensions and verify the result before submitting.
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [A4 vs US Letter in PDFs: Dimensions, 72-Point Spec and Scaling Math](https://freetoolsmenu.com/pdf-tools/a4-vs-us-letter-pdf-page-sizes/) — Compare ISO 216 A4 and US Letter PDF page sizes in millimeters, 72-point units, and 300 DPI pixels, with exact fit-to-page scaling percentages and print math.
+- [MB vs MiB and GB vs GiB: Why a 1 TB Drive Shows 931 GB](https://freetoolsmenu.com/converters/mb-vs-mib-gb-vs-gib-storage-units/) — Learn the exact math behind SI (MB, GB, TB) and IEC 80000-13:2025 (MiB, GiB, TiB) units, why Windows shows 931 GB on a 1 TB drive, and Mbps vs MB/s.
+- [Title Case Rules Compared: AP vs APA 7th vs Chicago 18th vs MLA 9th](https://freetoolsmenu.com/text-tools/title-case-rules-ap-apa-chicago-mla/) — Compare AP, APA 7th, Chicago 18th (5-letter preposition rule), and MLA 9th title case capitalization rules, worked edge cases, and code case styles.
+- [Image Aspect Ratios & Print Crop Math: Why 4:3 Photos Lose Edges](https://freetoolsmenu.com/image-tools/image-aspect-ratio-print-crop-math/) — Calculate exact crop-loss percentages when printing 4:3 phone or 3:2 camera photos at 4x6, 5x7, and 8x10, with 300 PPI pixel tables and social ratios.
+- [PDF Upload Limits for USCIS, Courts & Email: Split & Base64 Math](https://freetoolsmenu.com/pdf-tools/pdf-upload-size-limits-split-merge/) — Verified 2026 PDF size caps for USCIS (12 MB), CEAC (4 MB), CM/ECF courts (35-50 MB), Gmail (25 MB), and Outlook, with Base64 overhead and split math.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/freetoolsmenu.html](https://egealp96.github.io/lcd-media-games-directory/sites/freetoolsmenu.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -38,6 +47,8 @@ description: "Free browser-based tools: word counter, percentage calculator, pas
 
 - **Wave 2 (2026-12-23):** Submitted to [iAmCorey/awesome-indie-hacker-tools#463](https://github.com/iAmCorey/awesome-indie-hacker-tools/pull/463).
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [AI Origin Check](https://egealp96.github.io/lcd-media-games-directory/sites/aiorigincheck.html) — [https://www.aiorigincheck.com](https://www.aiorigincheck.com)
@@ -45,4 +56,4 @@ description: "Free browser-based tools: word counter, percentage calculator, pas
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

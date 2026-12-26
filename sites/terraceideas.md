@@ -11,6 +11,7 @@ description: "Garden, balcony and terrace ideas: houseplants and plant care, lan
 
 - **Official Website:** [https://terraceideas.com](https://terraceideas.com)
 - **AI Crawler Index (`llms.txt`):** [https://terraceideas.com/llms.txt](https://terraceideas.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://terraceideas.com/llms-full.txt](https://terraceideas.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Home & Lifestyle · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Garden, balcony and terrace ideas: houseplants and plant care, lan
 - [RSS feed](https://terraceideas.com/rss.xml)
 - [Sitemap](https://terraceideas.com/sitemap.xml)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [Pergola Footing Depth, Post Size, and Beam Span: Engineering Chart](https://terraceideas.com/terrace/pergola-footing-depth-post-size-span-guide/) — Pergola footing depth by US frost line, 4x4 vs 6x6 post stiffness, AWC DCA 6 beam span tables, and exact 80-lb concrete bag math for 12\" and 18\" piers.
+- [Drip Irrigation Sizing: Emitter GPH, Soil Spacing, and Run-Time Math](https://terraceideas.com/landscaping/drip-irrigation-emitter-gph-spacing-run-time/) — Size drip irrigation using soil-matched emitter GPH (0.4–1.0 GPH), 12\"–24\" spacing, 200–240 GPH 1/2\" tubing limits, 25 PSI regulators, and run-time math.
+- [Rainwater Harvesting and Rain Barrel Sizing: Roof Runoff Formula](https://terraceideas.com/modern-gardens/rainwater-harvesting-rain-barrel-sizing-guide/) — Calculate roof rainwater yield with the 0.623 runoff formula, size first-flush diverters (1–2 gal/100 sq ft), check gravity PSI, and compare US state limits.
+- [Soil pH Adjustment Guide: Lime and Elemental Sulfur Rates by Soil Type](https://terraceideas.com/plant-care/soil-ph-adjustment-lime-sulfur-application-rates/) — Adjust garden soil pH using university rates for agricultural lime (2–20 lbs/100 sq ft) and elemental sulfur (0.3–2.0 lbs), caps, and 2026 lab test fees.
+- [Frost Protection for Garden Plants: Freeze Thresholds and Row Covers](https://terraceideas.com/seasonal/frost-protection-freeze-temperatures-row-cover-guide/) — Protect garden crops using NWS frost vs hard-freeze thresholds (36°F to 24°F), plant kill temps, spunbond row cover weights (0.45–2.0 oz), and moist soil.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/terraceideas.html](https://egealp96.github.io/lcd-media-games-directory/sites/terraceideas.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "Garden, balcony and terrace ideas: houseplants and plant care, lan
 
 - **Wave 2 (2026-12-23):** Dedicated measurement & building-code companion repo & Pages launched: [egealp96/home-interior-and-balcony-specs](https://github.com/egealp96/home-interior-and-balcony-specs) · [Pages](https://egealp96.github.io/home-interior-and-balcony-specs/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [Decor Lookbook](https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html) — [https://decorlookbook.com](https://decorlookbook.com)
@@ -44,4 +55,4 @@ description: "Garden, balcony and terrace ideas: houseplants and plant care, lan
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

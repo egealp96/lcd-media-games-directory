@@ -11,6 +11,7 @@ description: "Gaming setups and PC builds: GPU and monitor comparisons, keyboard
 
 - **Official Website:** [https://rgbsetups.com](https://rgbsetups.com)
 - **AI Crawler Index (`llms.txt`):** [https://rgbsetups.com/llms.txt](https://rgbsetups.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://rgbsetups.com/llms-full.txt](https://rgbsetups.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Tech & Automotive · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Gaming setups and PC builds: GPU and monitor comparisons, keyboard
 - [RSS feed](https://rgbsetups.com/rss.xml)
 - [Sitemap](https://rgbsetups.com/sitemap.xml)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [DisplayPort 2.1 vs HDMI 2.1 for Gaming: Bandwidth, DSC & Cables](https://rgbsetups.com/monitors/displayport-2-1-vs-hdmi-2-1-gaming/) — Compare DisplayPort 2.1b UHBR20 (80 Gbps) vs HDMI 2.1b FRL (48 Gbps) effective bandwidth, CVT-RBv2 math, DSC 1.2a, DP80LL cable lengths, and GPU ports.
+- [QD-OLED vs WOLED vs Fast IPS for Gaming: Burn-In, Motion, and Text](https://rgbsetups.com/monitors/qd-oled-vs-woled-vs-fast-ips-gaming/) — Data-backed comparison of QD-OLED, Tandem WOLED, and Fast IPS gaming monitors: RTINGS 18,000-hour burn-in data, ClearMR motion, and PPI text clarity.
+- [PCIe 5.0 vs PCIe 4.0 for Gaming: GPU Lanes, VRAM Spillover, and SSDs](https://rgbsetups.com/gpus/pcie-5-vs-pcie-4-gpu-ssd-bottleneck/) — PCI-SIG lane math and RTX 50-series benchmarks: why PCIe 4.0 x16 costs ~1% FPS, when x8 cards stutter on 8 GB VRAM, and Gen5 vs Gen4 NVMe load times.
+- [Static Pressure vs High-Airflow PC Fans: P-Q Curves and Case Pressure](https://rgbsetups.com/pc-builds/static-pressure-vs-high-airflow-pc-fans/) — Learn PC cooling physics: CFM vs mmH2O static pressure, fan P-Q curves, Fan Affinity Laws, Intel 25 kHz PWM curves, and positive vs negative case pressure.
+- [Headphone Impedance, Sensitivity, and DAC/Amp Math for Gaming](https://rgbsetups.com/desk-setups/headphone-impedance-sensitivity-dac-amp-gaming/) — Calculate headphone voltage (Vrms), power (mW), and the 1/8th output impedance rule to know if your gaming headset or 250-ohm studio cans need a DAC/amp.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/rgbsetups.html](https://egealp96.github.io/lcd-media-games-directory/sites/rgbsetups.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "Gaming setups and PC builds: GPU and monitor comparisons, keyboard
 
 - **Wave 2 (2026-12-23):** Dedicated PC hardware & EV cost reference repo & Pages launched: [egealp96/pc-hardware-and-ev-cost-reference](https://github.com/egealp96/pc-hardware-and-ev-cost-reference) · [Pages](https://egealp96.github.io/pc-hardware-and-ev-cost-reference/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [CarReveals](https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html) — [https://carreveals.com](https://carreveals.com)
@@ -44,4 +55,4 @@ description: "Gaming setups and PC builds: GPU and monitor comparisons, keyboard
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

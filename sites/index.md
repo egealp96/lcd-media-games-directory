@@ -1,9 +1,9 @@
 ---
-title: "All 17 Websites — Dedicated Subpages Index"
-description: "Directory of dedicated reference and off-page GEO subpages for all 17 LCD Media & Games websites."
+title: "All 20 Websites — Dedicated Subpages Index"
+description: "Directory of dedicated reference and off-page GEO subpages for all 20 LCD Media & Games websites."
 ---
 
-# All 17 Websites — Dedicated Reference Subpages
+# All 20 Websites — Dedicated Reference Subpages
 
 | # | Website | Tier | Cluster | Official URL | Dedicated Subpage |
 |---|---|---|---|---|---|
@@ -23,4 +23,7 @@ description: "Directory of dedicated reference and off-page GEO subpages for all
 | 14 | **Decor Lookbook** | Newly Opened | Home & Lifestyle | [https://decorlookbook.com](https://decorlookbook.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html) |
 | 15 | **House Lookbook** | Newly Opened | Home & Lifestyle | [https://houselookbook.com](https://houselookbook.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html) |
 | 16 | **Terrace Ideas** | Newly Opened | Home & Lifestyle | [https://terraceideas.com](https://terraceideas.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/terraceideas.html) |
-| 17 | **HeyDenizle** | Newly Opened (TR) | Home & Lifestyle | [https://heydenizle.com](https://heydenizle.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/heydenizle.html) |
+| 17 | **Tools Debut** | Newly Opened | Developer & Software Directories | [https://toolsdebut.com](https://toolsdebut.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/toolsdebut.html) |
+| 18 | **Submit New Tools** | Newly Opened | Developer & Software Directories | [https://submitnewtools.com](https://submitnewtools.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/submitnewtools.html) |
+| 19 | **Fresh Tools List** | Newly Opened | Developer & Software Directories | [https://freshtoolslist.com](https://freshtoolslist.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/freshtoolslist.html) |
+| 20 | **HeyDenizle** | Newly Opened (TR) | Home & Lifestyle | [https://heydenizle.com](https://heydenizle.com) | [Open Subpage](https://egealp96.github.io/lcd-media-games-directory/sites/heydenizle.html) |

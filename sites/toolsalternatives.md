@@ -11,6 +11,7 @@ description: "Software comparisons and alternatives: CRM, project management, ac
 
 - **Official Website:** [https://toolsalternatives.com](https://toolsalternatives.com)
 - **AI Crawler Index (`llms.txt`):** [https://toolsalternatives.com/llms.txt](https://toolsalternatives.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://toolsalternatives.com/llms-full.txt](https://toolsalternatives.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Commerce & Software · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Software comparisons and alternatives: CRM, project management, ac
 - [Editorial policy](https://toolsalternatives.com/editorial-policy/)
 - [Owen Brooks, Software Editor](https://toolsalternatives.com/author/owen-brooks/)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [Slack free plan limits: 90-day history and free alternatives](https://toolsalternatives.com/productivity/slack-free-plan-limits/) — Compare Slack Free's 90-day history cap, 1-year deletion rule, and 10-app ceiling against Pumble, Zulip, Mattermost, Rocket.Chat, Discord, and Teams Free.
+- [Figma seat pricing: Full, Dev, and Collab seats explained](https://toolsalternatives.com/saas-pricing/figma-seat-pricing/) — Decode Figma's Full, Dev, Collab, and View seat pricing across Starter, Professional, Organization, and Enterprise plans with team cost math and Penpot.
+- [Jira Free vs Linear vs GitHub Projects for small teams](https://toolsalternatives.com/project-management/jira-vs-linear-vs-github-projects/) — Compare Jira Free's 10-user ceiling, Linear's 250-issue cap, and GitHub Projects' 50,000-item limit with worked monthly bills for 5 to 25 engineers.
+- [Airtable free plan limits and open-source alternatives](https://toolsalternatives.com/no-code/airtable-free-plan-limits/) — See every Airtable Free cap (1,000 records/base, 1 GB attachments, 5 editors) and compare Baserow, NocoDB, Grist, and SeaTable cloud and self-hosted tiers.
+- [Lemon Squeezy alternatives before March 31, 2027: fee math](https://toolsalternatives.com/comparisons/lemon-squeezy-alternatives/) — Lemon Squeezy shuts down March 31, 2027. Compare Stripe Managed Payments (promo vs standard), Paddle, Polar.sh tiers, and DIY Stripe Tax with exact fee math.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/toolsalternatives.html](https://egealp96.github.io/lcd-media-games-directory/sites/toolsalternatives.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "Software comparisons and alternatives: CRM, project management, ac
 
 - **Wave 2 (2026-12-23):** Dedicated companion benchmark repo & GitHub Pages micro-site launched: [egealp96/ai-and-saas-free-tier-benchmarks](https://github.com/egealp96/ai-and-saas-free-tier-benchmarks) · [Pages](https://egealp96.github.io/ai-and-saas-free-tier-benchmarks/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [EcomStoreLaunch](https://egealp96.github.io/lcd-media-games-directory/sites/ecomstorelaunch.html) — [https://ecomstorelaunch.com](https://ecomstorelaunch.com)
@@ -44,4 +55,4 @@ description: "Software comparisons and alternatives: CRM, project management, ac
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

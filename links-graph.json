@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "hub": "https://egealp96.github.io/lcd-media-games-directory",
   "sites": [
     {
@@ -89,12 +89,13 @@
       "canonical_url": "https://www.aiorigincheck.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/aiorigincheck.html",
       "llms_txt": "https://www.aiorigincheck.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "freetoolsmenu",
         "aitoolsmatchup",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://www.aiorigincheck.com/llms-full.txt"
     },
     {
       "slug": "freetoolsmenu",
@@ -102,12 +103,13 @@
       "canonical_url": "https://freetoolsmenu.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/freetoolsmenu.html",
       "llms_txt": "https://freetoolsmenu.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "aiorigincheck",
         "toolsalternatives",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://freetoolsmenu.com/llms-full.txt"
     },
     {
       "slug": "ecomstorelaunch",
@@ -115,12 +117,13 @@
       "canonical_url": "https://ecomstorelaunch.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/ecomstorelaunch.html",
       "llms_txt": "https://ecomstorelaunch.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "toolsalternatives",
         "aitoolsmatchup",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://ecomstorelaunch.com/llms-full.txt"
     },
     {
       "slug": "aitoolsmatchup",
@@ -128,12 +131,13 @@
       "canonical_url": "https://aitoolsmatchup.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/aitoolsmatchup.html",
       "llms_txt": "https://aitoolsmatchup.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "toolsalternatives",
         "aiorigincheck",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://aitoolsmatchup.com/llms-full.txt"
     },
     {
       "slug": "toolsalternatives",
@@ -141,12 +145,13 @@
       "canonical_url": "https://toolsalternatives.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/toolsalternatives.html",
       "llms_txt": "https://toolsalternatives.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "ecomstorelaunch",
         "aitoolsmatchup",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://toolsalternatives.com/llms-full.txt"
     },
     {
       "slug": "carreveals",
@@ -154,12 +159,13 @@
       "canonical_url": "https://carreveals.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html",
       "llms_txt": "https://carreveals.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "rgbsetups",
         "houselookbook",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://carreveals.com/llms-full.txt"
     },
     {
       "slug": "rgbsetups",
@@ -167,12 +173,13 @@
       "canonical_url": "https://rgbsetups.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/rgbsetups.html",
       "llms_txt": "https://rgbsetups.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "carreveals",
         "decorlookbook",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://rgbsetups.com/llms-full.txt"
     },
     {
       "slug": "decorlookbook",
@@ -180,12 +187,13 @@
       "canonical_url": "https://decorlookbook.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html",
       "llms_txt": "https://decorlookbook.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "houselookbook",
         "terraceideas",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://decorlookbook.com/llms-full.txt"
     },
     {
       "slug": "houselookbook",
@@ -193,12 +201,13 @@
       "canonical_url": "https://houselookbook.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html",
       "llms_txt": "https://houselookbook.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "decorlookbook",
         "terraceideas",
         "lcdmediagames"
-      ]
+      ],
+      "llms_full_txt": "https://houselookbook.com/llms-full.txt"
     },
     {
       "slug": "terraceideas",
@@ -206,10 +215,56 @@
       "canonical_url": "https://terraceideas.com",
       "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/terraceideas.html",
       "llms_txt": "https://terraceideas.com/llms.txt",
-      "deep_links_count": 12,
+      "deep_links_count": 17,
       "related": [
         "decorlookbook",
         "houselookbook",
+        "lcdmediagames"
+      ],
+      "llms_full_txt": "https://terraceideas.com/llms-full.txt"
+    },
+    {
+      "slug": "freshtoolslist",
+      "name": "Fresh Tools List",
+      "canonical_url": "https://freshtoolslist.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/freshtoolslist.html",
+      "llms_txt": "https://freshtoolslist.com/llms.txt",
+      "llms_full_txt": "https://freshtoolslist.com/llms-full.txt",
+      "deep_links_count": 12,
+      "related": [
+        "toolsdebut",
+        "submitnewtools",
+        "toolsalternatives",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "submitnewtools",
+      "name": "Submit New Tools",
+      "canonical_url": "https://submitnewtools.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/submitnewtools.html",
+      "llms_txt": "https://submitnewtools.com/llms.txt",
+      "llms_full_txt": "https://submitnewtools.com/llms-full.txt",
+      "deep_links_count": 13,
+      "related": [
+        "toolsdebut",
+        "freshtoolslist",
+        "freetoolsmenu",
+        "lcdmediagames"
+      ]
+    },
+    {
+      "slug": "toolsdebut",
+      "name": "Tools Debut",
+      "canonical_url": "https://toolsdebut.com",
+      "subpage_url": "https://egealp96.github.io/lcd-media-games-directory/sites/toolsdebut.html",
+      "llms_txt": "https://toolsdebut.com/llms.txt",
+      "llms_full_txt": "https://toolsdebut.com/llms-full.txt",
+      "deep_links_count": 14,
+      "related": [
+        "submitnewtools",
+        "freshtoolslist",
+        "toolsalternatives",
         "lcdmediagames"
       ]
     },

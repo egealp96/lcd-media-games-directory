@@ -11,6 +11,7 @@ description: "New and upcoming cars, spec-by-spec comparisons, prices, EVs and h
 
 - **Official Website:** [https://carreveals.com](https://carreveals.com)
 - **AI Crawler Index (`llms.txt`):** [https://carreveals.com/llms.txt](https://carreveals.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://carreveals.com/llms-full.txt](https://carreveals.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Tech & Automotive · Language: `en`
 
@@ -29,6 +30,14 @@ description: "New and upcoming cars, spec-by-spec comparisons, prices, EVs and h
 - [RSS feed](https://carreveals.com/rss.xml)
 - [Sitemap](https://carreveals.com/sitemap.xml)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [Most reliable car brands 2027: J.D. Power, CR & RepairPal data](https://carreveals.com/reviews/most-reliable-car-brands-compared/) — Compare 2026 J.D. Power PP100 scores, December 2026 Consumer Reports rankings and RepairPal annual repair costs to see why the top car brands disagree.
+- [Best new cars under $30,000 for 2027: delivered prices & 5-year math](https://carreveals.com/best-by-budget/best-new-cars-under-30000/) — Ten 2026–2027 sedans, hybrids, SUVs and the $28,995 Chevy Bolt that stay under $30,000 after destination fees—ranked by EPA mpg and 5-year fuel cost.
+- [Porsche 911 Carrera vs 2027 Corvette Stingray: specs & 0-60 math](https://carreveals.com/luxury-sports/porsche-911-carrera-vs-corvette-stingray/) — Compare the 992.2 Porsche 911 Carrera ($137,850) and 2027 6.7L LS6 Corvette Stingray ($73,795) on horsepower, 0-60, depreciation and repair costs.
+- [New 2027 electric cars under $50,000: Rivian R2, Bolt, Leaf and specs](https://carreveals.com/new-upcoming-cars/2027-new-electric-cars-under-50000/) — Compare 8 new 2026–2027 EVs under $50,000 after federal tax credits ended—covering Rivian R2, Chevy Bolt, Nissan Leaf, Subaru Uncharted and NACS speed.
+- [Car lease vs buy math: money factor, residual value and 6-year cost](https://carreveals.com/specs-prices/car-lease-vs-buy-math/) — Decode Regulation M lease contracts, convert money factor to APR with the 2,400 rule, and compare 3-year vs. 6-year lease-and-buy math on a $40,000 car.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html](https://egealp96.github.io/lcd-media-games-directory/sites/carreveals.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "New and upcoming cars, spec-by-spec comparisons, prices, EVs and h
 
 - **Wave 2 (2026-12-23):** Dedicated PC hardware & EV cost reference repo & Pages launched: [egealp96/pc-hardware-and-ev-cost-reference](https://github.com/egealp96/pc-hardware-and-ev-cost-reference) · [Pages](https://egealp96.github.io/pc-hardware-and-ev-cost-reference/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [RGB Setups](https://egealp96.github.io/lcd-media-games-directory/sites/rgbsetups.html) — [https://rgbsetups.com](https://rgbsetups.com)
@@ -44,4 +55,4 @@ description: "New and upcoming cars, spec-by-spec comparisons, prices, EVs and h
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

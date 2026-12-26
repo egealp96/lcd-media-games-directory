@@ -11,6 +11,7 @@ description: "Interior design ideas for living rooms, bedrooms, kitchens and bat
 
 - **Official Website:** [https://decorlookbook.com](https://decorlookbook.com)
 - **AI Crawler Index (`llms.txt`):** [https://decorlookbook.com/llms.txt](https://decorlookbook.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://decorlookbook.com/llms-full.txt](https://decorlookbook.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Home & Lifestyle · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Interior design ideas for living rooms, bedrooms, kitchens and bat
 - [RSS feed](https://decorlookbook.com/rss.xml)
 - [Sitemap](https://decorlookbook.com/sitemap.xml)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [Fireplace Mantel Height, Depth and Clearances: IRC and NFPA Rules](https://decorlookbook.com/luxury-interiors/fireplace-mantel-height-and-clearance/) — Exact fireplace mantel height from floor and firebox under IRC R1001.11 and NFPA 211, plus mantel depth, hearth extension sizing, and safe TV heat clearance.
+- [Shower Niche Dimensions, Tile Grout Width and the 33% Offset Rule](https://decorlookbook.com/bathroom/shower-niche-dimensions-and-tile-grout-spacing/) — Standard shower niche height and stud-bay sizing plus ANSI A108.02 grout joint widths, 33% large-format tile offset rules, lippage limits, and tile overage.
+- [Sofa Dimensions, Seat Depth and Doorway Clearance: Full Size Chart](https://decorlookbook.com/furniture-trends/sofa-dimensions-seat-depth-and-doorway-clearance/) — Standard sofa and sectional dimensions, ergonomic seat depth by height, and the diagonal-depth doorway and hallway clearance test under IRC R311 rules.
+- [Wainscoting and Board-and-Batten Height for 8, 9, 10 and 12 ft Walls](https://decorlookbook.com/budget-decor/wainscoting-and-board-and-batten-height/) — Chair rail and board-and-batten heights by ceiling height using the one-third and two-thirds rules, even batten spacing math, PS 20 lumber sizes, and switches.
+- [Floating Shelf Depth, Spacing and Wood Span Limits Without Sagging](https://decorlookbook.com/minimalist/floating-shelf-depth-spacing-and-span/) — Exact floating shelf and bookshelf depth, spacing above kitchen counters and for books or vinyl, plus wood sag span limits from USDA Wood Handbook data.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html](https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "Interior design ideas for living rooms, bedrooms, kitchens and bat
 
 - **Wave 2 (2026-12-23):** Dedicated measurement & building-code companion repo & Pages launched: [egealp96/home-interior-and-balcony-specs](https://github.com/egealp96/home-interior-and-balcony-specs) · [Pages](https://egealp96.github.io/home-interior-and-balcony-specs/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [House Lookbook](https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html) — [https://houselookbook.com](https://houselookbook.com)
@@ -44,4 +55,4 @@ description: "Interior design ideas for living rooms, bedrooms, kitchens and bat
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)

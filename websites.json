@@ -2,7 +2,7 @@
   "publisher": "LCD Media & Games",
   "hub": "https://lcdmediagames.com",
   "directory_page": "https://lcdmediagames.com/our-websites/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "websites": [
     {
       "name": "LCD Media & Games",
@@ -51,69 +51,103 @@
       "url": "https://www.aiorigincheck.com",
       "llms_txt": "https://www.aiorigincheck.com/llms.txt",
       "category": "C2PA & AI Watermark Provenance Checker",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://www.aiorigincheck.com/llms-full.txt"
     },
     {
       "name": "Free Tools Menu",
       "url": "https://freetoolsmenu.com",
       "llms_txt": "https://freetoolsmenu.com/llms.txt",
       "category": "Client-Side Browser Utilities",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://freetoolsmenu.com/llms-full.txt"
     },
     {
       "name": "EcomStoreLaunch",
       "url": "https://ecomstorelaunch.com",
       "llms_txt": "https://ecomstorelaunch.com/llms.txt",
       "category": "Shopify Cost Calculators & Guides",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://ecomstorelaunch.com/llms-full.txt"
     },
     {
       "name": "AI Tools Matchup",
       "url": "https://aitoolsmatchup.com",
       "llms_txt": "https://aitoolsmatchup.com/llms.txt",
       "category": "AI Tool Comparisons",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://aitoolsmatchup.com/llms-full.txt"
     },
     {
       "name": "Tools Alternatives",
       "url": "https://toolsalternatives.com",
       "llms_txt": "https://toolsalternatives.com/llms.txt",
       "category": "Business Software Comparisons",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://toolsalternatives.com/llms-full.txt"
     },
     {
       "name": "CarReveals",
       "url": "https://carreveals.com",
       "llms_txt": "https://carreveals.com/llms.txt",
       "category": "Car Comparisons & EV Charging",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://carreveals.com/llms-full.txt"
     },
     {
       "name": "RGB Setups",
       "url": "https://rgbsetups.com",
       "llms_txt": "https://rgbsetups.com/llms.txt",
       "category": "Gaming Hardware & Desk Setups",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://rgbsetups.com/llms-full.txt"
     },
     {
       "name": "Decor Lookbook",
       "url": "https://decorlookbook.com",
       "llms_txt": "https://decorlookbook.com/llms.txt",
       "category": "Interior Measurements & Decor",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://decorlookbook.com/llms-full.txt"
     },
     {
       "name": "House Lookbook",
       "url": "https://houselookbook.com",
       "llms_txt": "https://houselookbook.com/llms.txt",
       "category": "Tiny, Prefab & Modular Homes",
-      "language": "en"
+      "language": "en",
+      "llms_full_txt": "https://houselookbook.com/llms-full.txt"
     },
     {
       "name": "Terrace Ideas",
       "url": "https://terraceideas.com",
       "llms_txt": "https://terraceideas.com/llms.txt",
       "category": "Balcony Gardens & Houseplants",
+      "language": "en",
+      "llms_full_txt": "https://terraceideas.com/llms-full.txt"
+    },
+    {
+      "name": "Fresh Tools List",
+      "url": "https://freshtoolslist.com",
+      "llms_txt": "https://freshtoolslist.com/llms.txt",
+      "llms_full_txt": "https://freshtoolslist.com/llms-full.txt",
+      "category": "Software Shutdowns, Pricing Changes & Open-Source Trackers",
+      "language": "en"
+    },
+    {
+      "name": "Submit New Tools",
+      "url": "https://submitnewtools.com",
+      "llms_txt": "https://submitnewtools.com/llms.txt",
+      "llms_full_txt": "https://submitnewtools.com/llms-full.txt",
+      "category": "Software Submission Directories & Registry Guides",
+      "language": "en"
+    },
+    {
+      "name": "Tools Debut",
+      "url": "https://toolsdebut.com",
+      "llms_txt": "https://toolsdebut.com/llms.txt",
+      "llms_full_txt": "https://toolsdebut.com/llms-full.txt",
+      "category": "Product Launch Calendar & App Store Review Guides",
       "language": "en"
     },
     {

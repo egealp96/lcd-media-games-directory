@@ -11,6 +11,7 @@ description: "Modern houses, luxury villas, tiny and prefab homes, bungalows, fl
 
 - **Official Website:** [https://houselookbook.com](https://houselookbook.com)
 - **AI Crawler Index (`llms.txt`):** [https://houselookbook.com/llms.txt](https://houselookbook.com/llms.txt)
+- **Full AI Corpus (`llms-full.txt`):** [https://houselookbook.com/llms-full.txt](https://houselookbook.com/llms-full.txt)
 - **Publisher Hub:** [LCD Media & Games](https://lcdmediagames.com/our-websites/)
 - **Tier / Cluster:** Newly Opened · Home & Lifestyle · Language: `en`
 
@@ -29,6 +30,14 @@ description: "Modern houses, luxury villas, tiny and prefab homes, bungalows, fl
 - [RSS feed](https://houselookbook.com/rss.xml)
 - [Sitemap](https://houselookbook.com/sitemap.xml)
 
+## Flagship Research & Reference Guides (December 2026)
+
+- [Floor joist span tables: 2x6 to 2x12 IRC limits by spacing and species](https://houselookbook.com/floor-plans/floor-joist-span-tables/) — IRC Table R502.3.1 floor joist spans for 2x6, 2x8, 2x10 and 2x12 lumber by species, spacing, dead load, cantilever rules, and engineered I-joist limits.
+- [Slab-on-grade vs crawlspace vs basement: cost, frost depth & IRC](https://houselookbook.com/modern-houses/slab-on-grade-vs-crawlspace-vs-basement/) — Compare slab-on-grade, crawlspace, and basement foundations using IRC Table R403.1 footing widths, frost-line math, 2024–2025 Census data, and real costs.
+- [IECC insulation R-value by climate zone: 2021 vs 2024 code tables](https://houselookbook.com/sustainable-homes/iecc-insulation-r-value-climate-zones/) — 2024 vs 2021 IECC Table R402.1.3 insulation R-values for Climate Zones 0–8, attic rollback math, Section R408 10-credit rules, and effective R-values.
+- [Manual J HVAC load calculation: why BTU per sq ft sizing fails](https://houselookbook.com/sustainable-homes/manual-j-hvac-load-calculation/) — How ACCA Manual J and Manual S size residential HVAC under IRC M1401.3, why 500 sq ft per ton oversizes tight homes, SEER2/HSPF2 minimums, and R-454B rules.
+- [ADU building rules by state: 2026 size limits, setbacks and fee caps](https://houselookbook.com/tiny-houses/adu-rules-and-size-limits-by-state/) — Compare 2026 statewide by-right ADU laws in CA, MA, WA, AZ, CO, OR, VT, ME, and MT—covering max sq ft, setbacks, fee caps, IRC fire walls, and costs.
+
 ## Off-Page SEO & GEO Citation Log
 
 - **Wave 1 (2026-12-23):** Dedicated GitHub Pages subpage created at [https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html](https://egealp96.github.io/lcd-media-games-directory/sites/houselookbook.html) and linked from the main [LCD Media & Games Directory](https://egealp96.github.io/lcd-media-games-directory/).
@@ -37,6 +46,8 @@ description: "Modern houses, luxury villas, tiny and prefab homes, bungalows, fl
 
 - **Wave 2 (2026-12-23):** Dedicated measurement & building-code companion repo & Pages launched: [egealp96/home-interior-and-balcony-specs](https://github.com/egealp96/home-interior-and-balcony-specs) · [Pages](https://egealp96.github.io/home-interior-and-balcony-specs/)
 
+- **Wave 3 (2026-12-26):** Published 5 primary-source-verified flagship guides (2,000+ words each with custom data visuals), added `/llms-full.txt`, completed 100% on-page/technical SEO & GEO audit, and connected full contextual internal links from pillar pages and tools.
+
 ## Related Sister Sites
 
 - [Decor Lookbook](https://egealp96.github.io/lcd-media-games-directory/sites/decorlookbook.html) — [https://decorlookbook.com](https://decorlookbook.com)
@@ -44,4 +55,4 @@ description: "Modern houses, luxury villas, tiny and prefab homes, bungalows, fl
 - [LCD Media & Games](https://egealp96.github.io/lcd-media-games-directory/sites/lcdmediagames.html) — [https://lcdmediagames.com](https://lcdmediagames.com)
 
 ---
-[← All 17 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
+[← All 20 Websites Directory](https://egealp96.github.io/lcd-media-games-directory/) · [All Subpages Index](https://egealp96.github.io/lcd-media-games-directory/sites/)
